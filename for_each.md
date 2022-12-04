@@ -2,7 +2,7 @@
 The `for_each` function is used to iterate over the elements of a collection, such as a list or an array. This function allows yo specify a block of code to be executed for each element in the collection
 
 ## Implementation
-In this repo, `for_each` function has implemented by two different ways:
+In this repo, `for_each` function has implemented by two ways:
  * just simple `for_each`
  * `for_each` which can be mutating values
 
