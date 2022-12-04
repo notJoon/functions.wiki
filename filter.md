@@ -40,7 +40,7 @@ where
 
  This code uses generics to make the `filter()` function flexible and reusable. The `F`, `T`, and `U` type parameters represent the types of the callback function, the elements in the original list, and the elements in the resulting list, respectively. 
 
- The function is also constrained by the `[Fn](https://doc.rust-lang.org/std/ops/trait.Fn.html#)` trait, which ensures that the callback function has the correct signature (takes an element of type `T` and returns an Option value of type `U`). The function then uses a for loop to iterate over the elements in the original list, applying the callback function to each element and adding the resulting values to a new list. Finally, the function returns the resulting list.
+ The function is also constrained by the [`Fn`](https://doc.rust-lang.org/std/ops/trait.Fn.html#) trait, which ensures that the callback function has the correct signature (takes an element of type `T` and returns an Option value of type `U`). The function then uses a for loop to iterate over the elements in the original list, applying the callback function to each element and adding the resulting values to a new list. Finally, the function returns the resulting list.
 
 ---
 
