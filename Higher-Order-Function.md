@@ -4,9 +4,14 @@
 For example, a common HOF is the `map()` function, which applies a given function to each element in a list or array and returns a new list with the results. HOF can make code more concise and readable, and can also be used to create powerful abstractions.
 
 ## implemented functions
-* `filter`
+* [`filter`](https://github.com/notJoon/functions/wiki/filter)
 * `for_each`
 * `map`
 * `fold` (or `reduce`)
 * `flat`
 * `flat_map`
+
+---
+
+## Reference 
+* [Higher-Order Function](https://en.wikipedia.org/wiki/Higher-order_function)
