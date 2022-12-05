@@ -18,11 +18,12 @@ callback function (of type `F`) must implement the [`Fn`](https://doc.rust-lang.
 a reference to a value of type `T` as input.
 
 This function has two parameters:
- - arr: a reference to the input vector, of type `&Vec<T>`
- - callback: the function to apply to each element, of type `F`
+ - `arr`: a reference to the input vector, of type `&Vec<T>`
+ - `callback`: the function to apply to each element, of type `F`
 
 ### `for_each`
 This function, as already knows, is just simple `for_each` function. 
+
 ```rust
 pub fn for_each<T, F>(arr: &Vec<T>, callback: F)
 where
