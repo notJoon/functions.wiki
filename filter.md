@@ -42,6 +42,22 @@ where
 
  The function is also constrained by the [`Fn`](https://doc.rust-lang.org/std/ops/trait.Fn.html#) trait, which ensures that the callback function has the correct signature (takes an element of type `T` and returns an Option value of type `U`). The function then uses a for loop to iterate over the elements in the original list, applying the callback function to each element and adding the resulting values to a new list. Finally, the function returns the resulting list.
 
+## Example
+One possible use case for this function is to filter a list of numbers to only include even numbers. This can be done by passing a callback function that takes a number as its argument and returns Some if the number is even, and None otherwise. For example:
+
+```rust
+let numbers = vec![1, 2, 3, 4, 5, 6];
+
+// Define a callback function that checks if a number is even.
+let is_even = |x| if x % 2 == 0 { Some(x) } else { None };
+
+// Use the `filter` function to only include even numbers in the resulting list.
+let even_numbers = filter(numbers, is_even);
+
+// The resulting list should be [2, 4, 6].
+```
+
+
 ---
 
 ## Reference
