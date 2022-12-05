@@ -5,8 +5,8 @@ For example, a common HOF is the `map()` function, which applies a given functio
 
 ## implemented functions
 * [`filter`](https://github.com/notJoon/functions/wiki/filter)
-* `for_each`
-* `map`
+* [`for_each`](https://github.com/notJoon/functions/wiki/for_each)
+* [`map`](https://github.com/notJoon/functions/wiki/map)
 * `fold` (or `reduce`)
 * `flat`
 * `flat_map`
