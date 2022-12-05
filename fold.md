@@ -13,7 +13,9 @@ The closure takes two arguments: an accumulator value, which is initially set to
 
 ## Implementation
 
-The `fold` function takes in a `Vec` of type `T`, an `initial value` of type `U`, and a `callback` function of type `F`. The callback function takes in two arguments, the first of which is of type `U` and the second of which is of type `T`. The callback function must also return a value of type `U`.
+The `fold` function takes in a `Vec` of type `T`, an `initial value` of type `U`, and a `callback` function of type `F`. 
+
+The callback function takes in two arguments, the first of which is of type `U` and the second of which is of type `T`. The callback function must also return a value of type `U`.
 
 ```rust
 fn fold<F, T, U>(arr: Vec<T>, init: U, callback: F) -> U 
@@ -36,7 +38,9 @@ where
 }
 ```
 
-The `fold` function applies the callback function to each element of the Vec in turn, using the result of the previous application as the first argument to the next application. The initial value provided to `fold` is used as the first argument to the callback function for the first iteration. The result of the final iteration is returned by `fold` as the final result.
+The `fold` function applies the callback function to each element of the Vec in turn, using the result of the previous application as the first argument to the next application. 
+
+The initial value provided to `fold` is used as the first argument to the callback function for the first iteration. The result of the final iteration is returned by `fold` as the final result.
 
 ## Example
 ```rust
@@ -47,4 +51,6 @@ let sum = fold(vec, 0, |acc, x| acc + x);
 ```
 In this example, the callback function provided to `fold` is an anonymous closure that takes in `acc` and `x` as arguments, and returns the sum of `acc` and `x`. This closure is applied to each element of `vec` in turn, with the result of the previous application being used as the first argument to the next application. 
 
-The initial value provided to `fold` is `0`, so this is used as the first argument to the callback function for the first iteration. After all iterations are complete, the result of the final iteration (i.e. the sum of all elements of vec) is returned by `fold` as the final result.
+The initial value provided to `fold` is `0`, so this is used as the first argument to the callback function for the first iteration. 
+
+After all iterations are complete, the result of the final iteration (i.e. the sum of all elements of vec) is returned by `fold` as the final result.
