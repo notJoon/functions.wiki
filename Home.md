@@ -1,7 +1,5 @@
 Instruction for Function Repository
 
----
-
 ## Function Lists
 [[filter]]  
 [[flat]]  
