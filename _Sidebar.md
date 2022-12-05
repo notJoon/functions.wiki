@@ -6,6 +6,8 @@
 ## Functions
 [[filter]]
 
+[[fold]]
+
 [[for_each]]
 
 [[map]]
