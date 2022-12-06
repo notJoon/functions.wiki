@@ -6,6 +6,10 @@
 ## Functions
 [[filter]]
 
+[[flat]]
+
+[[flat_map]]
+
 [[fold]]
 
 [[for_each]]
